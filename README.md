@@ -61,14 +61,15 @@ The code and text written for these works are under the MIT licence (see `LICENS
 <br>
 
 <p align="center">
-  <sub>Made by CodePawl, an independent 3D studio in Vietnam.</sub>
+  <sub>Made by CodePawl, a 3D research company in Vietnam.</sub>
   <br>
   <sub>
-    <a href="https://codepawl.com">Website</a> ·
-    <a href="https://x.com/codepawl">X</a> ·
-    <a href="https://github.com/codepawl">GitHub</a> ·
-    <a href="https://huggingface.co/codepawl">Hugging Face</a> ·
-    <a href="https://www.youtube.com/@codepawlhq">YouTube</a> ·
-    <a href="https://www.threads.com/@codepawl">Threads</a>
+    <a href="https://codepawl.com">Website</a> |
+    <a href="https://x.com/codepawl">X</a> |
+    <a href="https://github.com/codepawl">GitHub</a> |
+    <a href="https://huggingface.co/codepawl">Hugging Face</a> |
+    <a href="https://www.youtube.com/@codepawlhq">YouTube</a> |
+    <a href="https://www.threads.com/@codepawl">Threads</a> |
+      <a href="https://www.linkedin.com/company/codepawl/">LinkedIn</a>
   </sub>
 </p>
